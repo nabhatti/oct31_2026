@@ -14,6 +14,6 @@ jobs:
         run: |
           whoami
           cat /etc/os-release
-          dockcer --version
+          docker --version
           docker compose version
           systemctl status docker
