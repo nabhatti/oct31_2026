@@ -18,8 +18,10 @@ jobs:
           docker compose version
           systemctl status docker
           ls -al
+
        - name: mystep2- checkout the source code
          uses: actions/checkout@v4
+
        - name: mystep3- checkout the source code is available in workspace or not
          run: ls -al
          
