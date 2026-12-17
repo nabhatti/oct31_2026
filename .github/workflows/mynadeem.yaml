@@ -22,3 +22,10 @@ jobs:
 
       - name: mystep3 - Verify source code in workspace
         run: ls -al
+
+      - name: mystep4 - Verify source code in workspace
+        run: |
+          docker image build -t nabhatti/myimage_oct31:t${{ github.run_number }} -f Dockerfile .
+
+      - name: mystep5- Check if the image is build success
+        run: docker images 
