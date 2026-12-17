@@ -22,6 +22,7 @@ jobs:
          uses: actions/checkout@v4
        - name: mystep3- checkout the source code is available in workspace or not
          run: ls -al
-      #  - name: mystep2- Build Docker image
-      #    run: |
-      #      docker image build -t nabhatti/myimage_oct31:t1 -f Dockerfile .
+         
+       #  - name: mystep2- Build Docker image
+       #    run: |
+       #      docker image build -t nabhatti/myimage_oct31:t1 -f Dockerfile .
